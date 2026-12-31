@@ -1,0 +1,282 @@
+{
+ "blog": [
+  {
+   "body": [
+    "Inside every tooth is soft tissue called pulp, which contains nerves and blood vessels. When decay or injury reaches this inner tissue, the tooth can become painful or infected.",
+    "Signs that deserve a dental assessment include sensitivity to hot or cold that lingers, pain while biting, throbbing pain that disturbs sleep, swelling, or a small pimple-like bump on the gum near a tooth.",
+    "Root canal care aims to remove infected tissue from inside the tooth, clean and shape the canals, and seal them so the natural tooth can be kept. Whether it is suitable depends on examination and, where needed, an X-ray.",
+    "This article is demo content for the website concept and general information only. If you have tooth pain, please contact Afsan Dental Care / Skyline Dental Care on WhatsApp for guidance."
+   ],
+   "category": "Endodontics",
+   "excerpt": "Lingering sensitivity, pain while biting, or a pimple on the gum can be signs that the inside of a tooth needs assessment.",
+   "id": "root-canal-pain-signs",
+   "image": "treatment",
+   "title": "Root Canal Care: Signs Your Tooth May Need Attention"
+  },
+  {
+   "body": [
+    "Plaque is a soft film of bacteria that forms on teeth every day. If it is not removed well, it hardens into tartar, especially near the gum line, and only professional instruments can remove it safely.",
+    "Early gum inflammation often shows as bleeding while brushing, swollen gums, or persistent bad breath. Caught early, it is usually manageable with professional cleaning and better daily habits.",
+    "Brush twice a day with fluoride toothpaste, clean between your teeth daily, and do not ignore bleeding gums. Your dentist can advise how often scaling is right for you.",
+    "This article is demo content for the website concept and general information only. For personal advice, please message the clinic on WhatsApp."
+   ],
+   "category": "Preventive Care",
+   "excerpt": "Bleeding gums and bad breath often start with tartar that brushing alone cannot remove.",
+   "id": "scaling-healthy-gums",
+   "image": "detail",
+   "title": "Scaling & Polishing: Why Professional Cleaning Matters"
+  },
+  {
+   "body": [
+    "A child's first dental visit does not need to be stressful. In most cases it is a short, friendly checkup where the dentist looks at developing teeth, checks for early cavities, and talks with parents about brushing and food habits.",
+    "Before the visit, tell your child in simple words that the dentist will count and look at their teeth. Avoid using dental visits as a threat, and try to book at a time when your child is usually rested and calm.",
+    "At home, brush twice a day with a small amount of fluoride toothpaste as advised for your child's age, limit frequent sugary snacks and drinks, and do not put a child to sleep with a bottle of milk or juice.",
+    "This article is demo content for the website concept and general information only. For advice about your own child, please message Afsan Dental Care / Skyline Dental Care on WhatsApp."
+   ],
+   "category": "Children Dental Care",
+   "excerpt": "A gentle first checkup helps children feel safe at the dentist and helps parents build good brushing habits early.",
+   "id": "child-first-dental-visit",
+   "image": "reception",
+   "title": "Your Child's First Dental Visit: What Parents Can Expect"
+  }
+ ],
+ "clinic": {
+  "address": "House 11, Road NS1, Block K, Eastern Housing Pallabi (2nd Phase), opposite Grameen Mosque, Mirpur, Dhaka",
+  "area": "Pallabi & Mirpur-1, Dhaka",
+  "chambers": [
+   {
+    "address": "House 11, Road NS1, Block K, Eastern Housing Pallabi (2nd Phase), opposite Grameen Mosque, Mirpur, Dhaka",
+    "mapDirections": "https://www.google.com/maps/dir/?api=1&destination=23.829896,90.350129",
+    "mapOpen": "https://www.google.com/maps/search/?api=1&query=23.829896,90.350129",
+    "name": "Afsan Dental Care — Pallabi Chamber",
+    "mapEmbed": "https://www.google.com/maps?q=23.829896,90.350129&z=16&output=embed"
+   },
+   {
+    "address": "House 12-13, Road 21, New C Block, Rainkhola Bazar, Zoo Road, Mirpur-1, Dhaka-1216 (east of Laz Pharma)",
+    "mapDirections": "https://www.google.com/maps/dir/?api=1&destination=House+12-13+Road+21+New+C+Block+Rainkhola+Bazar+Zoo+Road+Mirpur-1+Dhaka-1216",
+    "mapOpen": "https://www.google.com/maps/search/?api=1&query=Skyline+Dental+Care+House+12-13+Road+21+New+C+Block+Rainkhola+Bazar+Zoo+Road+Mirpur-1+Dhaka",
+    "name": "Skyline Dental Care — Mirpur-1 Chamber",
+    "mapEmbed": "https://www.google.com/maps?q=Skyline+Dental+Care+House+12-13+Road+21+New+C+Block+Rainkhola+Bazar+Zoo+Road+Mirpur-1+Dhaka&z=16&output=embed"
+   }
+  ],
+  "days": "Open every day, including Friday",
+  "facebook": "https://www.facebook.com/groups/213423222484728/permalink/2481774032316291/",
+  "focus": [
+   "General dental treatment",
+   "Advanced endodontics",
+   "Scaling, polishing & whitening",
+   "Pediatric dental care",
+   "Facial aesthetics"
+  ],
+  "hoursNote": "Clinic card: Morning 10 AM–1 PM and Evening 5–9 PM. The online listing shows 5–9 PM, so please confirm today's chamber time on WhatsApp before visiting.",
+  "lat": 23.829896,
+  "lng": 90.350129,
+  "mapDirections": "https://www.google.com/maps/dir/?api=1&destination=23.829896,90.350129",
+  "mapEmbed": "https://www.google.com/maps?q=23.829896,90.350129&z=16&output=embed",
+  "mapOpen": "https://www.google.com/maps/search/?api=1&query=23.829896,90.350129",
+  "name": "Afsan Dental Care / Skyline Dental Care",
+  "phoneDisplay": "01770-491159",
+  "phoneHref": "tel:+8801770491159",
+  "shortName": "Afsan Dental Care",
+  "tagline": "Complete dental care at two Mirpur chambers — Pallabi and Zoo Road",
+  "whatsappNumber": "8801770491159"
+ },
+ "doctor": {
+  "bookingOption": "Dr. Afsana Jui",
+  "credentials": [
+   "BDS — University of Dhaka (DU)",
+   "PGT — Oral & Maxillofacial Surgery"
+  ],
+  "focusAreas": [
+   "General dental treatment",
+   "Advanced endodontics",
+   "Oral & maxillofacial surgery care",
+   "Pediatric dental care",
+   "Facial aesthetics"
+  ],
+  "label": "Dr. Afsana Jui",
+  "name": "Dr. Afsana Jui",
+  "nameNote": "Real doctor photo to be added once provided by the clinic; the image shown is illustrative"
+ },
+ "faqs": [
+  {
+   "a": "Afsan Dental Care is at House 11, Road NS1, Block K, Eastern Housing Pallabi (2nd Phase), opposite Grameen Mosque, Mirpur. Skyline Dental Care is at House 12-13, Road 21, New C Block, Rainkhola Bazar, Zoo Road, Mirpur-1, Dhaka-1216, east of Laz Pharma.",
+   "q": "Where are the two chambers located?"
+  },
+  {
+   "a": "Fill in the appointment form on this page, choose your preferred chamber, and confirm the preview. It will open WhatsApp with your details ready to send to 01770-491159. You can also tap any WhatsApp button to message the clinic directly.",
+   "q": "How do I book an appointment?"
+  },
+  {
+   "a": "Yes. The clinic's public post says patients are seen every day of the week, including Friday. The clinic card shows Morning 10 AM–1 PM and Evening 5–9 PM, while the online listing shows 5–9 PM, so please confirm today's chamber time on WhatsApp before visiting.",
+   "q": "Is the clinic open on Friday?"
+  },
+  {
+   "a": "Dr. Afsana Jui, BDS (University of Dhaka), with PGT in Oral & Maxillofacial Surgery.",
+   "q": "Who is the doctor?"
+  },
+  {
+   "a": "General dental treatment, advanced endodontics (root canal), scaling, polishing and whitening, pediatric dental care, and facial aesthetics are listed among the clinic's public services. Please confirm your specific treatment on WhatsApp when booking.",
+   "q": "Which services are available?"
+  },
+  {
+   "a": "No. This is a demo concept website and no prices are shown. Please ask the clinic directly on WhatsApp for current charges after examination.",
+   "q": "Are treatment prices listed on this website?"
+  }
+ ],
+ "gallery": [
+  {
+   "caption": "Treatment room concept",
+   "image": "hero"
+  },
+  {
+   "caption": "Reception concept",
+   "image": "reception"
+  },
+  {
+   "caption": "Dental chair concept",
+   "image": "treatment"
+  },
+  {
+   "caption": "Instruments detail concept",
+   "image": "detail"
+  },
+  {
+   "caption": "Waiting area concept",
+   "image": "receptionLeft"
+  },
+  {
+   "caption": "Operatory concept",
+   "image": "treatmentRight"
+  },
+  {
+   "caption": "Smile care concept",
+   "image": "heroRight"
+  },
+  {
+   "caption": "Clinic detail concept",
+   "image": "detailLeft"
+  }
+ ],
+ "services": [
+  {
+   "detail": "A general dental visit starts with listening to your concern, examining your teeth and gums, and explaining the findings in simple language. Treatment is planned step by step, so you know what is needed now, what can wait, and how to protect your teeth at home. Afsan Dental Care / Skyline Dental Care sees patients at Pallabi and Mirpur-1, so you can choose the chamber closer to you.",
+   "id": "general-dental-treatment",
+   "image": "heroRoom",
+   "points": [
+    "Full teeth and gum checkup",
+    "Pain and sensitivity assessment",
+    "Clear treatment plan before starting",
+    "Home-care guidance after treatment"
+   ],
+   "short": "Complete checkup and everyday dental care for pain, sensitivity, broken teeth and gum problems at both Mirpur chambers.",
+   "status": "Clinic service",
+   "title": "General Dental Treatment"
+  },
+  {
+   "detail": "When decay or injury reaches the inner pulp of a tooth, it can cause lingering sensitivity, pain while biting, or throbbing pain that disturbs sleep. Endodontic (root canal) treatment removes infected tissue from inside the tooth, cleans and seals the canals, and aims to keep your natural tooth. Suitability is decided after examination and, where needed, an X-ray.",
+   "id": "advanced-endodontics",
+   "image": "treatment",
+   "points": [
+    "Deep decay and tooth-pain assessment",
+    "Root canal treatment planning",
+    "Focus on saving the natural tooth",
+    "Aftercare guidance at every step"
+   ],
+   "short": "Root canal care to relieve deep tooth pain and save your natural tooth wherever possible.",
+   "status": "Clinic service",
+   "title": "Advanced Endodontics (Root Canal)"
+  },
+  {
+   "detail": "Even with regular brushing, hard tartar can build up around the gum line and cause bleeding, bad breath and gum disease. Scaling removes plaque and tartar from tooth surfaces, and polishing smooths the teeth so new deposits form more slowly. Regular professional cleaning is one of the simplest ways to protect your gums and keep your smile fresh.",
+   "id": "scaling-polishing",
+   "image": "detail",
+   "points": [
+    "Plaque and tartar removal",
+    "Bleeding-gum assessment",
+    "Fresher breath and smoother teeth",
+    "Brushing and flossing guidance"
+   ],
+   "short": "Professional cleaning to remove plaque and tartar, freshen breath and keep gums healthy.",
+   "status": "Clinic service",
+   "title": "Scaling & Polishing"
+  },
+  {
+   "detail": "Tea, coffee, tobacco and age can gradually stain teeth. Professional whitening is planned only after checking your teeth, gums and any existing fillings, so the result looks natural and your enamel stays protected. Your dentist will explain what shade improvement is realistic for you and how to maintain it.",
+   "id": "teeth-whitening",
+   "image": "heroRight",
+   "points": [
+    "Stain and shade assessment first",
+    "Supervised, enamel-conscious process",
+    "Natural-looking result planning",
+    "Maintenance guidance after whitening"
+   ],
+   "short": "Brighten stained or dull teeth safely under dental supervision for a confident smile.",
+   "status": "Clinic service",
+   "title": "Teeth Whitening"
+  },
+  {
+   "detail": "Children need a calm first experience at the dentist. A pediatric visit checks developing teeth, looks for early cavities, and helps parents build good brushing and food habits at home. Booking at a time when your child is rested, and explaining the visit in simple words beforehand, makes the appointment easier for everyone.",
+   "id": "pediatric-dental-care",
+   "image": "reception",
+   "points": [
+    "Gentle child dental checkup",
+    "Early cavity detection",
+    "Brushing and diet guidance for parents",
+    "Calm, friendly approach"
+   ],
+   "short": "Gentle dental checkup and treatment guidance for children, with parents involved at every step.",
+   "status": "Clinic service",
+   "title": "Pediatric Dental Care"
+  },
+  {
+   "detail": "A healthy smile and balanced facial appearance go together. Facial aesthetic services are listed among the clinic's public services; the exact procedures currently available should be confirmed directly with the clinic on WhatsApp before booking, so your consultation can be planned around your concern and medical history.",
+   "id": "facial-aesthetics",
+   "image": "detailRight",
+   "points": [
+    "Aesthetic concern consultation",
+    "Smile and facial balance discussion",
+    "Confirm available procedures on WhatsApp",
+    "Personalised plan after assessment"
+   ],
+   "short": "Facial aesthetic consultation to complement your smile — please confirm available procedures on WhatsApp.",
+   "status": "Clinic service",
+   "title": "Facial Aesthetics"
+  }
+ ],
+ "technology": [
+  {
+   "status": "Demo — to confirm",
+   "text": "Comfortable treatment setup for examination and procedures. Exact equipment details will be published once confirmed by the clinic.",
+   "title": "Modern Dental Unit"
+  },
+  {
+   "status": "Demo — to confirm",
+   "text": "Instrument sterilisation and hygiene process details will be added here once confirmed by the clinic.",
+   "title": "Sterilisation & Safety"
+  },
+  {
+   "status": "Demo — to confirm",
+   "text": "Appointment reminders and treatment follow-up process will be described here once confirmed by the clinic.",
+   "title": "Digital Records & Follow-up"
+  }
+ ],
+ "whyChoose": [
+  {
+   "text": "Afsan Dental Care in Pallabi and Skyline Dental Care on Zoo Road, Mirpur-1 — choose the chamber closer to your home.",
+   "title": "Two Mirpur Chambers"
+  },
+  {
+   "text": "Care by Dr. Afsana Jui, BDS (DU) with PGT in Oral & Maxillofacial Surgery.",
+   "title": "Qualified Doctor"
+  },
+  {
+   "text": "Patients are seen every day of the week, including Friday. Confirm today's chamber time on WhatsApp.",
+   "title": "Open Every Day"
+  },
+  {
+   "text": "One number for both chambers — 01770-491159. Book your serial in under a minute.",
+   "title": "Easy WhatsApp Booking"
+  }
+ ]
+}
